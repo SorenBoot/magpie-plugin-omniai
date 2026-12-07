@@ -18,6 +18,8 @@ magpie quota omniai
 
 从源码本地安装时，在本项目目录执行 `magpie plugin add .`，登录和验证命令相同。
 
+GitHub 仓库带有 `magpie-plugin` Topic，可由 Magpie「插件 → 发现 → 非官方插件 · GitHub」自动发现，搜索 `OmniAi` 或 `SorenBoot`。新增标签后需要等待 GitHub 索引、Magpie 插件目录及本地缓存刷新；直接使用上述安装命令无需等待搜索更新。
+
 Windows 未把 Magpie 加到 PATH 时，使用它的安装路径：
 
 ```powershell
@@ -40,7 +42,7 @@ Magpie 的每日签到、额度卡片、后台续期属于宿主扩展。独立 
 
 ## Magpie 图标
 
-`icon.png` 来自 OmniAi 网页实际显示的 Logo，随插件打包，由 `auth.icon` 以 `data:image/png;base64,...` 提供给 Magpie。更换图标时替换该文件，再重新加载插件。站点的 `/logo.svg` 是默认 Sub2API 图标。
+`icon.png` 来自 OmniAi 网页实际显示的 Logo，随插件打包，由 `auth.icon` 以 `data:image/png;base64,...` 提供给 Magpie。`package.json` 的 `magpie.icon` 指向仓库中的同一张图片，用于安装前的发现卡片。更换图标时替换该文件，再重新加载插件。站点的 `/logo.svg` 是默认 Sub2API 图标。
 
 ## 三种登录方式
 

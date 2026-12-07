@@ -22,6 +22,7 @@
   "homepage": "https://github.com/SorenBoot/magpie-plugin-omniai#readme",
   "keywords": ["magpie", "opencode", "omniai", "checkin"],
   "magpie": {
+    "icon": "https://raw.githubusercontent.com/SorenBoot/magpie-plugin-omniai/master/icon.png",
     "name": "OmniAi",
     "summary": {
       "zh": "OmniAi：浏览器、API Key 或网页令牌登录，多账号、每日签到、额度和长会话处理。",
