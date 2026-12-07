@@ -1,0 +1,33 @@
+{
+  "name": "magpie-plugin-omniai",
+  "version": "0.1.0",
+  "description": "OmniAi Magpie / OpenCode 插件：三种登录、多账号、每日签到、额度与动态轮次处理",
+  "type": "module",
+  "main": "./index.mjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "bun test",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "files": [
+    "index.mjs", "browser.mjs", "history.mjs", "turn-limits.mjs",
+    "stream-limits.mjs", "scripts/smoke.mjs", "README.md", "LICENSE", "icon.png"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SorenBoot/magpie-plugin-omniai.git"
+  },
+  "bugs": { "url": "https://github.com/SorenBoot/magpie-plugin-omniai/issues" },
+  "homepage": "https://github.com/SorenBoot/magpie-plugin-omniai#readme",
+  "keywords": ["magpie", "opencode", "omniai", "checkin"],
+  "magpie": {
+    "name": "OmniAi",
+    "summary": {
+      "zh": "OmniAi：浏览器、API Key 或网页令牌登录，多账号、每日签到、额度和长会话处理。",
+      "en": "OmniAi browser, API key and web-token sign-in, multiple accounts, daily check-in, usage and adaptive history packing."
+    },
+    "maxConcurrency": 4,
+    "options": { "historyPacking": true }
+  }
+}
